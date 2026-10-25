@@ -27,3 +27,7 @@ Centers the typing indicator and hides dots for TestCord / MochaCord.
 
 **Author:** RainMuSt8 (`rainmuststay`) — `v1.0.4`  
 Built with help from OpenCode AI.
+
+---
+
+**Release:** [v1.0.0](https://github.com/rainmuststay/The-Rain-Repo/releases)
