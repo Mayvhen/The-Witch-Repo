@@ -5,5 +5,5 @@ Built by RainMuSt8.
 
 | Preview | Mod | What it does |
 |---|---|---|
-| <img src="https://github.com/rainmuststay/The-Rain-Repo/raw/main/media/preview/Centered-Typing.gif" width="400" alt="Centered-Typing preview"> | [Centered-Typing](testcord/css/Centered-Typing/README.md) | Centers the typing indicator and hides dots. Works with MochaCord. |
+| <img src="https://github.com/rainmuststay/The-Rain-Repo/raw/main/media/preview/Centered-Typing-v2.gif" width="400" alt="Centered-Typing preview"> | [Centered-Typing](testcord/css/Centered-Typing/README.md) | Centers the typing indicator and hides dots. Works with MochaCord. |
 | <img src="https://github.com/rainmuststay/The-Rain-Repo/raw/main/media/preview/radial-preview-v2.png" width="400" alt="Radial preview"> | [Radial Status + Square Rounded](testcord/css/Radial%20Status%20+%20Square%20Rounded/README.md) | Rounded square avatars with colored radial status rings. Works with MochaCord. |
