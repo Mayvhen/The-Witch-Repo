@@ -6,6 +6,6 @@ Issues and pull requests for `typing-centered.css`, `Radial Status + Square Roun
 
 - Theme code lives in `css/typing-centered.css`.
 - Preview media is in `media/Centered-Typing.gif`.
-- Releases are published at [Centered-Typing releases](https://github.com/rainmuststay/Centered-Typing/releases).
+- Releases are published at [The-Rain-Repo releases](https://github.com/rainmuststay/The-Rain-Repo/releases).
 
 Built with help from OpenCode AI.
