@@ -1,0 +1,26 @@
+# Inter Everywhere
+
+Forces the Inter typeface on the whole client — messages, inputs, code blocks and pseudo-elements.
+
+---
+
+## What the CSS does
+
+- **Loads Inter** — imports the variable font (weights 100–900, regular + italic) from Google Fonts.
+- **Overrides Discord's font variables** — `--font`, `--font-primary`, `--font-display`, `--font-headline` and `--font-code` all point to Inter.
+- **Covers everything** — `font-family: 'Inter'` is applied to every element, `::before` and `::after`, so nothing falls back to the default font.
+
+---
+
+## Import
+
+```text
+@import url("https://raw.githubusercontent.com/Mayvhen/The-Witch-Repo/main/testcord/css/Inter%20Everywhere/Inter%20Everywhere.css");
+```
+
+---
+
+**Author:** Grande Sorciere (`Mayvhen`) — `v1.0.0`  
+Built with help from OpenCode AI.
+
+---

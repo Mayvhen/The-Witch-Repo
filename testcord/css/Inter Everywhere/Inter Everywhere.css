@@ -1,0 +1,25 @@
+/**
+ * @name Inter Everywhere
+ * @description Forces Inter on every element, including inputs, code and pseudo-elements.
+ * @author Grande Sorciere
+ * @version 1.0.0
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root,
+body,
+#app-mount {
+    --font: 'Inter' !important;
+    --code-font: 'Inter' !important;
+    --font-primary: 'Inter', sans-serif !important;
+    --font-display: 'Inter', sans-serif !important;
+    --font-headline: 'Inter', sans-serif !important;
+    --font-code: 'Inter', sans-serif !important;
+}
+
+*,
+*::before,
+*::after {
+    font-family: 'Inter', sans-serif !important;
+}
