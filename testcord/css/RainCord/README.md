@@ -4,6 +4,8 @@ My main theme — a fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) 
 
 Fork of: [DavidHiFi/MochaCord](https://github.com/DavidHiFi/MochaCord).
 
+<img src="https://github.com/rainmuststay/The-Rain-Repo/raw/main/media/preview/raincord-preview.png" width="640" alt="RainCord preview">
+
 ---
 
 ## What the CSS does
@@ -28,4 +30,4 @@ Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.0.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.0.0)
+**Release:** [v1.1.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.1.0)

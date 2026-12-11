@@ -2,7 +2,7 @@
 
 SMS-style chat bubbles with rounded corners.
 
-<img src="https://github.com/rainmuststay/The-Rain-Repo/raw/main/media/preview/chat-preview.png" width="640" alt="Chat Bubbles preview">
+<img src="https://github.com/rainmuststay/The-Rain-Repo/raw/main/media/preview/chat-preview-v2.png" width="640" alt="Chat Bubbles preview">
 
 ---
 
@@ -24,9 +24,9 @@ SMS-style chat bubbles with rounded corners.
 
 ---
 
-**Author:** RainMuSt8 (`rainmuststay`) — `v1.2.0`  
+**Author:** RainMuSt8 (`rainmuststay`) — `v1.3.0`  
 Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.2.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/chat-bubbles-v1.2.0)
+**Release:** [v1.3.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/chat-bubbles-v1.3.0)
