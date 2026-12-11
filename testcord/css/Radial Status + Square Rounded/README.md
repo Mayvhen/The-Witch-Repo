@@ -2,7 +2,7 @@
 
 Rounded square avatars with colored radial status rings.
 
-<img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/radial-preview-v2.png" width="640" alt="Radial Status + Square Rounded preview">
+<img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/radial-preview-v3.png" width="640" alt="Radial Status + Square Rounded preview">
 
 ---
 

@@ -4,6 +4,8 @@ My main theme — a fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) 
 
 Fork of: [DavidHiFi/MochaCord](https://github.com/DavidHiFi/MochaCord).
 
+<img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/witchcord-preview.png" width="640" alt="WitchCord preview">
+
 ---
 
 ## What the CSS does
@@ -28,4 +30,4 @@ Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.0.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.0.0)
+**Release:** [v1.1.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.1.0)

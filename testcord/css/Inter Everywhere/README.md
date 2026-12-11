@@ -2,6 +2,8 @@
 
 Forces the Inter typeface on the whole client — messages, inputs, code blocks and pseudo-elements.
 
+<img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/inter-everywhere-preview.png" width="640" alt="Inter Everywhere preview">
+
 ---
 
 ## What the CSS does
