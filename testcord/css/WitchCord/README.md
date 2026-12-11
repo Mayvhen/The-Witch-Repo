@@ -30,4 +30,4 @@ Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.2.2)
+**Release:** [v1.2.3](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.2.3)
