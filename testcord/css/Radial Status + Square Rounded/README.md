@@ -30,4 +30,4 @@ Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.0.0](https://github.com/Mayvhen/The-Witch-Repo/releases)
+**Release:** [v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/radial-status-v1.2.0)
