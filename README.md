@@ -1,17 +1,10 @@
-<div align="center">
-
 # The Witch Repo
 
 A curated collection of warm, low-contrast CSS themes and snippets for [TestCord](https://github.com/TestcordDev/TestCord).
 
-<h6 align="center">
-  <a href="#themes">Themes</a> ·
-  <a href="#palette">Palette</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="CONTRIBUTING.md">Contributing</a>
-</h6>
+<div align="center">
 
-<p align="center">
+<p>
   <a href="https://github.com/Mayvhen/The-Witch-Repo/releases"><img src="https://img.shields.io/github/v/release/Mayvhen/The-Witch-Repo?colorA=2b2622&colorB=d4be98&style=flat-square&label=latest" alt="Release"></a>
   <a href="https://github.com/Mayvhen/The-Witch-Repo/stargazers"><img src="https://img.shields.io/github/stars/Mayvhen/The-Witch-Repo?colorA=2b2622&colorB=d4be98&style=flat-square" alt="Stars"></a>
   <a href="https://github.com/Mayvhen/The-Witch-Repo/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-2b2622?colorA=2b2622&colorB=d4be98&style=flat-square" alt="License"></a>
@@ -19,62 +12,15 @@ A curated collection of warm, low-contrast CSS themes and snippets for [TestCord
 
 <br>
 
-<a href="media/preview/witchcord-preview.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/witchcord-preview.png" alt="WitchCord" width="880"></a>
+| Preview | Mod | What it does | Release |
+|---|---|---|---|
+| <img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/witchcord-preview.png" width="320" alt="WitchCord preview"> | [WitchCord](testcord/css/WitchCord/README.md) | My main theme — a fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) with local tweaks and extra snippets. | [⬇ v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.2.0) |
+| <img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/Centered-Typing-v2.gif" width="320" alt="Centered-Typing preview"> | [Centered-Typing](testcord/css/Centered-Typing/README.md) | Centers the typing indicator and hides dots. <br>Works best with WitchCord. | [⬇ v1.3.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/centered-typing-v1.3.0) |
+| <img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/radial-preview-v3.png" width="320" alt="Radial preview"> | [Radial Status + Square Rounded](testcord/css/Radial%20Status%20+%20Square%20Rounded/README.md) | Rounded square avatars with colored radial status rings. | [⬇ v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/radial-status-v1.2.0) |
+| <img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/chat-preview-v2.png" width="320" alt="Chat Bubbles preview"> | [Chat Bubbles](testcord/css/Chat%20Bubbles/README.md) | SMS-style chat bubbles with rounded corners. | [⬇ v1.3.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/chat-bubbles-v1.3.0) |
+| <img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/inter-everywhere-preview.png" width="320" alt="Inter Everywhere preview"> | [Inter Everywhere](testcord/css/Inter%20Everywhere/README.md) | Forces the Inter typeface everywhere — messages, inputs, code blocks, pseudo-elements. | [⬇ v1.0.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/inter-everywhere-v1.0.0) |
 
 </div>
-
----
-
-## Themes
-
-### [WitchCord](testcord/css/WitchCord/README.md)
-*My primary theme — a fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) by DavidHiFi, featuring refined icon colors, cleaned font boundaries, and modular snippet imports.*
-
-[Docs](testcord/css/WitchCord/README.md) &nbsp;·&nbsp; [Download v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.2.0)
-
-<br>
-
-<div align="center">
-<a href="media/preview/chat-preview-v2.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/chat-preview-v2.png" alt="Chat Bubbles" width="760"></a>
-</div>
-
-### [Chat Bubbles](testcord/css/Chat%20Bubbles/README.md)
-*SMS-style chat bubbles with rounded corners (10px). Avatars keep their own independent radius.*
-
-[Docs](testcord/css/Chat%20Bubbles/README.md) &nbsp;·&nbsp; [Download v1.3.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/chat-bubbles-v1.3.0)
-
-<br>
-
-<div align="center">
-<a href="media/preview/radial-preview-v3.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/radial-preview-v3.png" alt="Radial Status" width="320"></a>
-</div>
-
-### [Radial Status + Square Rounded](testcord/css/Radial%20Status%20+%20Square%20Rounded/README.md)
-*Rounded square avatars paired with colored radial status rings.*
-
-[Docs](testcord/css/Radial%20Status%20+%20Square%20Rounded/README.md) &nbsp;·&nbsp; [Download v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/radial-status-v1.2.0)
-
-<br>
-
-<div align="center">
-<a href="media/preview/Centered-Typing-v2.gif"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/Centered-Typing-v2.gif" alt="Centered Typing" width="600"></a>
-</div>
-
-### [Centered-Typing](testcord/css/Centered-Typing/README.md)
-*Centers the typing indicator and hides bouncing dots.*
-
-[Docs](testcord/css/Centered-Typing/README.md) &nbsp;·&nbsp; [Download v1.3.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/centered-typing-v1.3.0)
-
-<br>
-
-<div align="center">
-<a href="media/preview/inter-everywhere-preview.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/inter-everywhere-preview.png" alt="Inter Everywhere" width="460"></a>
-</div>
-
-### [Inter Everywhere](testcord/css/Inter%20Everywhere/README.md)
-*Forces the Inter typeface across the entire client (messages, inputs, code blocks, pseudo-elements).*
-
-[Docs](testcord/css/Inter%20Everywhere/README.md) &nbsp;·&nbsp; [Download v1.0.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/inter-everywhere-v1.0.0)
 
 ---
 
