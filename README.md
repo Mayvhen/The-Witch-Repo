@@ -25,7 +25,7 @@ A curated collection of warm, low-contrast CSS themes and snippets for [TestCord
 ### [RainCord](testcord/css/RainCord/README.md)
 My primary theme — a warm, low-contrast dark theme. A fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) with customized icon colors and clean layout adjustments.
 
-[Docs](testcord/css/RainCord/README.md) &nbsp;·&nbsp; [Download v1.1.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.1.0)
+[Docs](testcord/css/RainCord/README.md) &nbsp;·&nbsp; [Download v1.2.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.2.0)
 
 <br>
 
