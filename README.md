@@ -5,7 +5,6 @@
 A curated collection of warm, low-contrast CSS themes and snippets for [TestCord](https://github.com/TestcordDev/TestCord).
 
 <h6 align="center">
-  <a href="#themes">Themes</a> ·
   <a href="#palette">Palette</a> ·
   <a href="#installation">Installation</a> ·
   <a href="CONTRIBUTING.md">Contributing</a>
@@ -17,64 +16,67 @@ A curated collection of warm, low-contrast CSS themes and snippets for [TestCord
   <a href="https://github.com/Mayvhen/The-Witch-Repo/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-2b2622?colorA=2b2622&colorB=d4be98&style=flat-square" alt="License"></a>
 </p>
 
-<br>
-
-<a href="media/preview/witchcord-preview.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/witchcord-preview.png" alt="WitchCord" width="880"></a>
-
 </div>
 
 ---
-
-## Themes
 
 ### [WitchCord](testcord/css/WitchCord/README.md)
 My primary theme — a warm, low-contrast dark theme. A fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) with customized icon colors and clean layout adjustments.
 
 [Docs](testcord/css/WitchCord/README.md) &nbsp;·&nbsp; [Download v1.1.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.1.0)
 
----
-
 <div align="center">
-<a href="media/preview/chat-preview-v2.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/chat-preview-v2.png" alt="Chat Bubbles" width="760"></a>
+<br>
+<a href="media/preview/witchcord-preview.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/witchcord-preview.png" alt="WitchCord" width="880"></a>
 </div>
+
+---
 
 ### [Chat Bubbles](testcord/css/Chat%20Bubbles/README.md)
 Gives chat messages a clean, rounded bubble style. Avatars keep their original shape so they don't get awkwardly clipped.
 
 [Docs](testcord/css/Chat%20Bubbles/README.md) &nbsp;·&nbsp; [Download v1.3.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/chat-bubbles-v1.3.0)
 
----
-
 <div align="center">
-<a href="media/preview/radial-preview-v3.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/radial-preview-v3.png" alt="Radial Status" width="320"></a>
+<br>
+<a href="media/preview/chat-preview-v2.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/chat-preview-v2.png" alt="Chat Bubbles" width="760"></a>
 </div>
+
+---
 
 ### [Radial Status + Square Rounded](testcord/css/Radial%20Status%20+%20Square%20Rounded/README.md)
 Turns user avatars into rounded squares and adds a vibrant colored status ring around them.
 
 [Docs](testcord/css/Radial%20Status%20+%20Square%20Rounded/README.md) &nbsp;·&nbsp; [Download v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/radial-status-v1.2.0)
 
----
-
 <div align="center">
-<a href="media/preview/Centered-Typing-v2.gif"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/Centered-Typing-v2.gif" alt="Centered Typing" width="600"></a>
+<br>
+<a href="media/preview/radial-preview-v3.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/radial-preview-v3.png" alt="Radial Status" width="320"></a>
 </div>
+
+---
 
 ### [Centered-Typing](testcord/css/Centered-Typing/README.md)
 Moves the typing indicator to the center of the chat input box and hides the bouncing dots.
 
 [Docs](testcord/css/Centered-Typing/README.md) &nbsp;·&nbsp; [Download v1.3.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/centered-typing-v1.3.0)
 
----
-
 <div align="center">
-<a href="media/preview/inter-everywhere-preview.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/inter-everywhere-preview.png" alt="Inter Everywhere" width="460"></a>
+<br>
+<a href="media/preview/Centered-Typing-v2.gif"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/Centered-Typing-v2.gif" alt="Centered Typing" width="600"></a>
 </div>
+
+---
 
 ### [Inter Everywhere](testcord/css/Inter%20Everywhere/README.md)
 Replaces the default Discord font with the clean **Inter** font across the entire app.
 
 [Docs](testcord/css/Inter%20Everywhere/README.md) &nbsp;·&nbsp; [Download v1.0.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/inter-everywhere-v1.0.0)
+
+<div align="center">
+<br>
+<a href="media/preview/inter-everywhere-preview.png"><img src="https://github.com/Mayvhen/The-Witch-Repo/raw/main/media/preview/inter-everywhere-preview.png" alt="Inter Everywhere" width="460"></a>
+</div>
 
 ---
 
