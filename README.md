@@ -25,7 +25,7 @@ A curated collection of warm, low-contrast CSS themes and snippets for [TestCord
 ### [WitchCord](testcord/css/WitchCord/README.md)
 My primary theme — a warm, low-contrast dark theme. A fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) with customized icon colors and clean layout adjustments.
 
-[Docs](testcord/css/WitchCord/README.md) &nbsp;·&nbsp; [Download v1.1.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.1.0)
+[Docs](testcord/css/WitchCord/README.md) &nbsp;·&nbsp; [Download v1.2.0](https://github.com/Mayvhen/The-Witch-Repo/releases/tag/witchcord-v1.2.0)
 
 <br>
 
