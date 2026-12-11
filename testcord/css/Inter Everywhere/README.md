@@ -24,3 +24,5 @@ Forces the Inter typeface on the whole client — messages, inputs, code blocks 
 Built with help from OpenCode AI.
 
 ---
+
+**Release:** [v1.0.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/inter-everywhere-v1.0.0)
