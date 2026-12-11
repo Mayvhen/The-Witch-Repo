@@ -1,6 +1,6 @@
 # Centered-Typing
 
-Centers the typing indicator and hides dots for TestCord / MochaCord.
+Centers the typing indicator and hides dots for TestCord / RainCord.
 
 <img src="https://github.com/rainmuststay/The-Rain-Repo/raw/main/media/preview/Centered-Typing-v2.gif" width="640" alt="Centered-Typing preview">
 
@@ -23,6 +23,12 @@ Centers the typing indicator and hides dots for TestCord / MochaCord.
 @import url("https://raw.githubusercontent.com/rainmuststay/The-Rain-Repo/main/testcord/css/Centered-Typing/Centered-Typing.css");
 ```
 
+With [RainCord](https://github.com/rainmuststay/The-Rain-Repo/tree/main/testcord/css/RainCord), use the matching variant:
+
+```text
+@import url("https://raw.githubusercontent.com/rainmuststay/The-Rain-Repo/main/testcord/css/Centered-Typing/Centered-Typing-RainCord.css");
+```
+
 ---
 
 **Author:** RainMuSt8 (`rainmuststay`) — `v1.0.4`  
@@ -30,4 +36,4 @@ Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.0.0](https://github.com/rainmuststay/The-Rain-Repo/releases)
+**Release:** [v1.3.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/centered-typing-v1.3.0)
