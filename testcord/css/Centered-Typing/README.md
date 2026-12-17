@@ -31,9 +31,9 @@ With [RainCord](https://github.com/rainmuststay/The-Rain-Repo/tree/main/testcord
 
 ---
 
-**Author:** RainMuSt8 (`rainmuststay`) — `v1.0.4`  
+**Author:** RainMuSt8 (`rainmuststay`) — `v1.0.5`  
 Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.3.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/centered-typing-v1.3.0)
+**Release:** [v1.3.1](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/centered-typing-v1.3.1)

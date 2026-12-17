@@ -30,4 +30,4 @@ Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.2.3](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.2.3)
+**Release:** [v1.2.4](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.2.4)

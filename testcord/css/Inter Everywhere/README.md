@@ -22,9 +22,9 @@ Forces the Inter typeface on the whole client — messages, inputs, code blocks 
 
 ---
 
-**Author:** RainMuSt8 (`rainmuststay`) — `v1.0.0`  
+**Author:** RainMuSt8 (`rainmuststay`) — `v1.0.1`  
 Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.0.0](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/inter-everywhere-v1.0.0)
+**Release:** [v1.0.1](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/inter-everywhere-v1.0.1)

@@ -30,4 +30,4 @@ Built with help from OpenCode AI.
 
 ---
 
-**Release:** [v1.2.1](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/radial-status-v1.2.1)
+**Release:** [v1.2.2](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/radial-status-v1.2.2)
